@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GCP Quảng cáo và chiến lược</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet">
+<style>
+/* Bố cục: báo cáo hai khu vực, bảng và đường kẻ là chính, chỉ dùng nền màu cho kết luận */
+:root{--bg:#fbfcfb;--ink:#14201c;--soft:#55655f;--line:#dbe3df;--tint:#eef3f1;--pine:#0f4d3c;--on:#f4faf7;--flag:#a4570f;--flagbg:#fbefe0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1513;--ink:#e7efeb;--soft:#9db0a9;--line:#29352f;--tint:#17201d;--pine:#6fc7a8;--on:#0b1612;--flag:#f0ad63;--flagbg:#2c2013;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1513;--ink:#e7efeb;--soft:#9db0a9;--line:#29352f;--tint:#17201d;--pine:#6fc7a8;--on:#0b1612;--flag:#f0ad63;--flagbg:#2c2013;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.62 "Be Vietnam Pro",system-ui,sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 22px}h1,h2,h3{font-family:"Bricolage Grotesque","Be Vietnam Pro",sans-serif;line-height:1.18;text-wrap:balance;margin:0 0 12px}h1{font-size:clamp(30px,5vw,52px);letter-spacing:-.02em;max-width:19ch}h2{font-size:clamp(23px,3vw,31px)}h3{font-size:18px;margin-top:26px}p{margin:0 0 12px;max-width:70ch}a{color:var(--pine)}.soft{color:var(--soft)}.small{font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+header.w{padding:26px 22px 30px}.brand{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:34px}.brand b{color:var(--ink)}
+.tabs{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.tabs .w{display:flex;gap:4px;overflow-x:auto}.tabs button{font:600 14.5px "Be Vietnam Pro",sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--soft);padding:14px 12px 11px;cursor:pointer;white-space:nowrap}.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--pine)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+section{padding:38px 0 8px;scroll-margin-top:60px}section+section{border-top:1px solid var(--line);margin-top:26px}
+.idx{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:18px;font-size:13.5px}
+.scroll{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}th{font-size:12.5px;color:var(--soft);font-weight:600;border-bottom:2px solid var(--ink)}td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-left:10px}tfoot td{font-weight:700}tr.hl td{background:var(--flagbg)}tr.hl td:first-child{padding-left:8px}
+.key{background:var(--pine);color:var(--on);padding:18px 22px;border-radius:6px;margin:18px 0}.key p{margin:0;max-width:80ch}
+.warn{background:var(--flagbg);padding:16px 20px;border-radius:6px;margin:18px 0}.warn p:last-child,.warn ul{margin-bottom:0}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-block:2px solid var(--ink);margin:20px 0}.stats div{padding:14px 12px 14px 0}.stats span{display:block;font-size:12.5px;color:var(--soft)}.stats strong{font:700 clamp(21px,2.6vw,29px) "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}.two>div{min-width:0}
+ul,ol{padding-left:20px;margin:0 0 14px;max-width:74ch}li{margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:3px;white-space:nowrap;border:1px solid var(--line)}.tag.now{background:var(--pine);border-color:var(--pine);color:var(--on)}.tag.no{background:var(--flagbg);border-color:var(--flag);color:var(--flag)}
+.filter{display:flex;gap:6px;flex-wrap:wrap}.filter button,.copy{font:500 13px "Be Vietnam Pro",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 12px;border-radius:4px;cursor:pointer}.filter button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#chart{display:flex;align-items:flex-end;gap:3px;height:150px;border-bottom:1px solid var(--ink)}#chart button{flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;background:none;border:0;padding:0;cursor:pointer}#chart i{display:block;width:100%;background:var(--pine);opacity:.55;min-height:1px}#chart .ic i{background:var(--flag);opacity:1}#chart button:hover i,#chart [aria-current] i{opacity:1}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-top:4px}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:18px 0}.path div{background:var(--tint);padding:16px}.path b{display:block;margin-bottom:6px}.path p{font-size:13.5px;margin:0}
+.copyblock{border-top:1px solid var(--line);padding:14px 0}.line{margin:6px 0}.line span{font-size:12px;color:var(--soft);margin-left:8px;white-space:nowrap}
+.checks label{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}.checks input{margin-top:5px;accent-color:var(--pine);flex:none}.checks input:checked+span{text-decoration:line-through;color:var(--soft)}
+.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:var(--tint);padding:18px;border-radius:6px}.calc label{font-size:13px;display:block}.calc input{display:block;width:100%;margin-top:5px;padding:8px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px}.out{grid-column:1/-1;font-weight:600;margin:0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}
+footer.w{margin-top:44px;border-top:1px solid var(--line);padding:22px 22px 40px;font-size:13px;color:var(--soft)}
+[hidden]{display:none!important}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.two,.calc{grid-template-columns:1fr}.path{grid-template-columns:1fr}}
+@media print{.tabs,.filter{display:none}[role=tabpanel][hidden]{display:block!important}}
+</style>
+
+<header class="w">
+<div class="brand"><b>Global Career Path</b><span>Số liệu Meta Ads 01/11 đến 05/12/2026 (ngày 05/12 chưa hết ngày)</span></div>
+<h1>Ngân sách nhỏ, nên giữ được người quan tâm trước khi bán</h1>
+<p class="soft">Gửi chị Hằng. Phần đầu là hiệu quả quảng cáo hiện tại. Phần sau là đề xuất làm thương hiệu và bán hàng song song, tính theo quỹ thời gian của một người đang có công việc toàn thời gian.</p>
+</header>
+
+<div class="tabs"><div class="w" role="tablist">
+<button role="tab" id="t1" data-v="hieu-qua" aria-selected="true">Hiệu quả quảng cáo</button>
+<button role="tab" id="t2" data-v="chien-luoc" aria-selected="false">Đề xuất chiến lược</button>
+</div></div>
+
+<main class="w">
+<div id="v-hieu-qua" role="tabpanel" aria-labelledby="t1">
+
+<section>
+<h2>Tóm tắt</h2>
+<div class="stats">
+<div><span>Đã chi</span><strong>1.441.307đ</strong></div>
+<div><span>Lượt nhấp liên kết</span><strong>463</strong></div>
+<div><span>Lượt tải trang đích</span><strong>56</strong></div>
+<div><span>Bắt đầu thanh toán</span><strong>4</strong></div>
+<div><span>Mua hàng Meta ghi nhận</span><strong>0</strong></div>
+</div>
+<div class="key"><p>Hơn một nửa lượt nhấp đến từ Audience Network, tức quảng cáo hiện trong ứng dụng của bên thứ ba. Nhóm này chưa có lần bắt đầu thanh toán nào. Cả 4 lần đều đến từ Bảng tin Facebook. Việc nên làm đầu tiên là chỉnh vị trí hiển thị.</p></div>
+<p>Team xác nhận có một khách mua Coaching 1:1 (1.999.000đ). Meta chưa ghi nhận giao dịch này và chưa có bằng chứng khách đến từ đâu, nên báo cáo không tính ROAS.</p>
+<div class="scroll"><table><thead><tr><th>Kỳ</th><th class="n">Chi tiêu</th><th class="n">Hiển thị</th><th class="n">Nhấp</th><th class="n">CTR</th><th class="n">Tải trang</th><th class="n">Bắt đầu TT</th></tr></thead><tbody>
+<tr><td>01/11 đến 30/11</td><td class="n">1.219.564đ</td><td class="n">11.449</td><td class="n">411</td><td class="n">3,59%</td><td class="n">44</td><td class="n">2</td></tr>
+<tr><td>01/12 đến 05/12</td><td class="n">221.743đ</td><td class="n">1.523</td><td class="n">52</td><td class="n">3,41%</td><td class="n">12</td><td class="n">2</td></tr>
+</tbody><tfoot><tr><td>Tổng</td><td class="n">1.441.307đ</td><td class="n">12.972</td><td class="n">463</td><td class="n">3,57%</td><td class="n">56</td><td class="n">4</td></tr></tfoot></table></div>
+<h3>Chi tiêu theo ngày</h3>
+<div id="chart" role="group" aria-label="Chi tiêu theo ngày"></div>
+<div class="axis"><span>01/11</span><span>15/11</span><span>05/12</span></div>
+<p class="small" id="pick" aria-live="polite">Cột màu cam là ngày có bắt đầu thanh toán. Bấm vào cột để xem số.</p>
+</section>
+
+<section>
+<h2>Vị trí hiển thị</h2>
+<div class="scroll"><table><thead><tr><th>Vị trí</th><th class="n">Chi tiêu</th><th class="n">Tỷ trọng chi</th><th class="n">Nhấp</th><th class="n">CTR</th><th class="n">Tải trang / nhấp</th><th class="n">Chi phí / tải trang</th><th class="n">Bắt đầu TT</th></tr></thead><tbody>
+<tr><td>Bảng tin Facebook</td><td class="n">870.008đ</td><td class="n">60,4%</td><td class="n">96</td><td class="n">1,78%</td><td class="n">24,0%</td><td class="n">37.826đ</td><td class="n">4</td></tr>
+<tr><td>Facebook Reels</td><td class="n">354.287đ</td><td class="n">24,6%</td><td class="n">103</td><td class="n">4,99%</td><td class="n">8,7%</td><td class="n">39.365đ</td><td class="n">0</td></tr>
+<tr class="hl"><td>Audience Network</td><td class="n">172.450đ</td><td class="n">12,0%</td><td class="n">254</td><td class="n">5,79%</td><td class="n">8,7%</td><td class="n">7.839đ</td><td class="n">0</td></tr>
+<tr><td>Vị trí còn lại (Instagram, Threads, cột phải…)</td><td class="n">44.562đ</td><td class="n">3,1%</td><td class="n">10</td><td class="n">0,88%</td><td class="n">20,0%</td><td class="n">22.281đ</td><td class="n">0</td></tr>
+</tbody></table></div>
+<ul>
+<li>Bỏ Audience Network ra, CTR còn 2,43% (209 nhấp trên 8.588 hiển thị). Mức 3,57% của cả chiến dịch đang cao hơn thực chất.</li>
+<li>Audience Network cho lượt tải trang rẻ, nhưng 22 lượt đó chưa dẫn tới bước thanh toán nào. Mẫu còn nhỏ, em xem đây là lý do đủ để tắt thử, chưa phải kết luận cuối.</li>
+<li>Reels nhận một phần tư ngân sách trong khi mẫu đang chạy là banner ảnh. Giả định của em: ảnh tĩnh không hợp vị trí này. Nên làm video dọc rồi mới mở lại.</li>
+<li>Ngay trên Bảng tin, cứ 4 lượt nhấp mới có khoảng 1 lượt tải trang được ghi nhận. Vẫn cần kiểm tra tốc độ trang và sự kiện đo lường.</li>
+</ul>
+</section>
+
+<section>
+<h2>Bốn mẫu quảng cáo</h2>
+<div class="scroll"><table><thead><tr><th>Mẫu</th><th class="n">Chi tiêu</th><th class="n">Hiển thị</th><th class="n">Nhấp</th><th class="n">CTR</th><th class="n">Tải trang</th><th class="n">Bắt đầu TT</th></tr></thead><tbody>
+<tr><td>Bài 1: câu hỏi mở (Check 149K)</td><td class="n">371.717đ</td><td class="n">2.972</td><td class="n">150</td><td class="n">5,05%</td><td class="n">11</td><td class="n">0</td></tr>
+<tr><td>Bài 2: ba ly cà phê (Check 149K)</td><td class="n">347.679đ</td><td class="n">2.716</td><td class="n">90</td><td class="n">3,31%</td><td class="n">8</td><td class="n">1</td></tr>
+<tr><td>Bài 3: bức tranh rộng (Snapshot 499K)</td><td class="n">201.238đ</td><td class="n">1.907</td><td class="n">72</td><td class="n">3,78%</td><td class="n">13</td><td class="n">1</td></tr>
+<tr><td>Bài 4: không chỉ một hướng đi (Snapshot 499K)</td><td class="n">520.673đ</td><td class="n">5.377</td><td class="n">151</td><td class="n">2,88%</td><td class="n">24</td><td class="n">2</td></tr>
+</tbody></table></div>
+<p class="small soft">CTR của từng mẫu có lẫn lượt nhấp Audience Network, chưa nên dùng để xếp hạng.</p>
+<h3>Nội dung quảng cáo đang thiếu gì</h3>
+<ul>
+<li><b>Không mẫu nào nhắc đến chị Hằng.</b> Hơn 20 năm làm nhân sự, từng làm tại FPT, HiPT, Vingroup, EQuest, cùng chứng chỉ JCTC và JCDC là lý do lớn nhất để tin, mà người xem quảng cáo chưa thấy.</li>
+<li>Phần chữ kết thúc bằng tên gói và giá, chưa nói bước tiếp theo là gì.</li>
+<li>Landing page ghi trả kết quả sau 7 ngày làm việc kể từ khi khách hoàn thành khảo sát. Quảng cáo chưa nói điều này.</li>
+<li>Landing page chưa có phản hồi khách hàng, chỉ có mẫu minh họa đã che thông tin.</li>
+</ul>
+</section>
+
+<section>
+<h2>Chẩn đoán theo bốn góc</h2>
+<div class="scroll"><table><thead><tr><th>Góc</th><th>Dữ kiện</th><th>Nhận định</th><th>Việc cần làm</th></tr></thead><tbody>
+<tr><td><b>Quảng cáo</b></td><td>Vị trí tự động, có Audience Network. Độ tuổi cài 25 đến 65, khoảng 25 đến 40 chỉ là gợi ý cho Meta. Toàn quốc.</td><td>Ngân sách bị chia sang chỗ ít ý định. Vì độ tuổi chỉ là gợi ý nên quảng cáo vẫn đến người ngoài 40.</td><td>Tắt Audience Network, cột phải, Threads. Theo dõi tuổi thêm trước khi siết.</td></tr>
+<tr><td><b>Phễu</b></td><td>Từ quảng cáo đến landing page rồi Google Form, khách chuyển khoản và tải ảnh chứng từ.</td><td>Người chưa sẵn sàng trả tiền rời đi và GCP không còn cách liên hệ.</td><td>Thêm một bước nhận tài liệu miễn phí, đổi lấy số Zalo.</td></tr>
+<tr><td><b>Sản phẩm chào bán</b></td><td>Chi phí cho mỗi lần bắt đầu thanh toán khoảng 360.000đ. Gói mở đầu giá 149.000đ.</td><td>Bán thẳng gói 149K cho người lạ khó hoàn vốn quảng cáo. Giá trị nằm ở việc khách đi tiếp lên Snapshot và 1:1.</td><td>Tính hiệu quả theo cả hành trình khách, không theo riêng gói 149K.</td></tr>
+<tr><td><b>Dữ liệu</b></td><td>Link đã gắn UTM đủ cho 4 mẫu. Meta ghi 0 mua hàng. Có một khách 1:1 chưa rõ nguồn.</td><td>Chưa nối được tiền thu với quảng cáo.</td><td>Lập sổ lead và đơn, hỏi mỗi khách "anh/chị biết GCP từ đâu".</td></tr>
+</tbody></table></div>
+<p class="small soft">Ngân sách đang cài là 26.100đ mỗi nhóm, tổng 52.200đ/ngày. Team đang tính khoảng 60.000đ/ngày, cần đối chiếu hóa đơn xem phần chênh có phải thuế phí.</p>
+</section>
+</div>
+
+<div id="v-chien-luoc" role="tabpanel" aria-labelledby="t2" hidden>
+<nav class="idx" aria-label="Mục trong đề xuất"><a href="#khung" data-j="khung">Khung làm</a><a href="#opts" data-j="opts">Mọi phương án</a><a href="#goi" data-j="goi">Ba mức triển khai</a><a href="#ads" data-j="ads">Quảng cáo</a><a href="#lam" data-j="lam">Tài liệu và nội dung</a><a href="#lich" data-j="lich">Lịch 90 ngày</a><a href="#kpi" data-j="kpi">Chỉ số</a><a href="#chot" data-j="chot">Cần chị chốt</a></nav>
+
+<section id="khung">
+<h2>Xây thương hiệu và bán hàng trong cùng một đường đi</h2>
+<p>Cách làm này thường gọi là brandformance. Nội dung tự nhiên kéo người đến và tạo niềm tin. Một món quà hữu ích giúp giữ liên lạc. Chăm sóc đều rồi mới mời mua. Quảng cáo dùng để khuếch đại thứ đã có tín hiệu tốt.</p>
+<div class="path">
+<div><b>1. Được biết đến</b><p>Bài và video ngắn của chị Hằng, bài đăng chứa từ khóa người ta hay tìm.</p></div>
+<div><b>2. Để lại liên hệ</b><p>Bản tự kiểm tra "Ở lại, chuyển vai hay đổi nghề?" đổi lấy số Zalo.</p></div>
+<div><b>3. Được chăm sóc</b><p>Vài tin nhắn có ích trong 14 ngày, sau đó lời mời trao đổi 15 phút.</p></div>
+<div><b>4. Mua đúng gói</b><p>Check 149K, Snapshot 499K hoặc Coaching 1:1 tùy tình huống.</p></div>
+</div>
+<h3>Ba điều chỉnh để hợp với GCP</h3>
+<ul>
+<li>Chưa mở nhiều kênh cùng lúc. Một người có công việc toàn thời gian nên dồn vào một giọng nói và một fanpage.</li>
+<li>Chưa dùng kiểu "giảm giá chỉ hôm nay" với người mới. Coaching bán bằng niềm tin, khan hiếm không có thật dễ làm mất niềm tin đó.</li>
+<li>Đếm số người để lại liên hệ và số cuộc trao đổi. Lượt xem chỉ để biết nội dung có được phân phối hay không.</li>
+</ul>
+</section>
+
+<section id="opts">
+<h2>Mọi phương án khả thi</h2>
+<p class="soft small">Giờ của chị Hằng là ước tính theo tháng, chỉ để so sánh. Chi phí sản xuất nội dung phụ thuộc người nhận làm.</p>
+<div class="filter" role="group" aria-label="Lọc phương án"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="now" aria-pressed="false">Làm ngay</button><button data-f="later" aria-pressed="false">Làm sau</button><button data-f="no" aria-pressed="false">Chưa nên</button></div>
+<div class="scroll"><table id="otable"><thead><tr><th>Lớp</th><th>Phương án</th><th class="n">Giờ chị Hằng</th><th>Tiền ngoài ads</th><th>Đề xuất</th><th>Lý do</th></tr></thead><tbody>
+<tr data-s="now"><td>Nội dung</td><td>Chị Hằng quay video ngắn, quay gộp 2 buổi/tháng</td><td class="n">3 đến 4</td><td>Dựng video</td><td><span class="tag now">Làm ngay</span></td><td>Chuyên môn thật là lợi thế khó sao chép.</td></tr>
+<tr data-s="now"><td>Nội dung</td><td>Chị ghi âm 20 phút, người viết chuyển thành bài và carousel</td><td class="n">1 đến 2</td><td>Viết, thiết kế</td><td><span class="tag now">Làm ngay</span></td><td>Hợp khi chị chưa thoải mái trước máy quay.</td></tr>
+<tr data-s="now"><td>Nội dung</td><td>Làm lại fanpage: 3 tuyến bài (tình huống, cách nghĩ, sau hậu trường tư vấn), ghim bài giới thiệu chị</td><td class="n">1</td><td>Viết, thiết kế</td><td><span class="tag now">Làm ngay</span></td><td>Người bấm quảng cáo thường ghé trang để kiểm tra.</td></tr>
+<tr><td>Nội dung</td><td>LinkedIn cá nhân của chị, dùng lại bài fanpage</td><td class="n">1</td><td>Thấp</td><td><span class="tag">Làm sau</span></td><td>Gần với tệp đi làm, mở khi nhịp fanpage đã đều.</td></tr>
+<tr><td>Nội dung</td><td>Kênh TikTok riêng</td><td class="n">4 trở lên</td><td>Quay, dựng</td><td><span class="tag">Làm sau</span></td><td>Cần đăng dày. Chỉ thử bằng video đã làm cho Reels.</td></tr>
+<tr data-s="no"><td>Nội dung</td><td>Hệ thống kênh vệ tinh giấu mặt</td><td class="n">2</td><td>Cao</td><td><span class="tag no">Chưa nên</span></td><td>Tốn người vận hành, không tận dụng uy tín của chị.</td></tr>
+<tr data-s="no"><td>Nội dung</td><td>Kênh nhân viên</td><td class="n">0</td><td>Chưa rõ</td><td><span class="tag no">Chưa nên</span></td><td>Chưa có đội ngũ để làm.</td></tr>
+<tr data-s="now"><td>Tìm kiếm</td><td>SEO trên mạng xã hội: tiêu đề và câu đầu chứa cụm "chững lại trong công việc", "có nên đổi nghề", "tư vấn nghề nghiệp"</td><td class="n">0</td><td>Không đáng kể</td><td><span class="tag now">Làm ngay</span></td><td>Chỉ là cách viết bài đang đăng. Từ khóa cần kiểm tra lại.</td></tr>
+<tr><td>Tìm kiếm</td><td>Bài blog SEO trên website</td><td class="n">1</td><td>Viết bài</td><td><span class="tag">Làm sau</span></td><td>Cho kết quả chậm, viết lại từ video đã làm.</td></tr>
+<tr><td>Tìm kiếm</td><td>Thử nhỏ Google Search với từ khóa tư vấn nghề nghiệp</td><td class="n">0</td><td>Ngân sách riêng</td><td><span class="tag">Làm sau</span></td><td>Người tìm có ý định rõ hơn. Cần đo chuyển đổi trước.</td></tr>
+<tr data-s="now"><td>Cộng đồng</td><td>Xin phản hồi từ khách cũ, gồm khách 1:1 mới, có đồng ý bằng văn bản và ẩn danh nếu muốn</td><td class="n">1</td><td>Không</td><td><span class="tag now">Làm ngay</span></td><td>Landing page đang thiếu bằng chứng.</td></tr>
+<tr><td>Cộng đồng</td><td>Trả lời câu hỏi trong nhóm nghề nghiệp, Threads</td><td class="n">2</td><td>Không</td><td><span class="tag">Làm sau</span></td><td>Hữu ích nhưng tốn giờ đều đặn.</td></tr>
+<tr><td>Cộng đồng</td><td>Đồng tổ chức với cộng đồng nhân sự, trường, đối tác cũ</td><td class="n">3</td><td>Thấp</td><td><span class="tag">Làm sau</span></td><td>Mượn được tệp sẵn, cần có tài liệu và quy trình trước.</td></tr>
+<tr data-s="no"><td>Cộng đồng</td><td>Thuê người ảnh hưởng, seeding trả phí</td><td class="n">1</td><td>Cao</td><td><span class="tag no">Chưa nên</span></td><td>Chưa có số chuyển đổi để biết mức đáng chi.</td></tr>
+<tr data-s="now"><td>Giữ liên hệ</td><td>Bản tự kiểm tra, thu số qua biểu mẫu của Meta</td><td class="n">1</td><td>Thiết kế 1 lần</td><td><span class="tag now">Làm ngay</span></td><td>Không phụ thuộc tốc độ landing page.</td></tr>
+<tr><td>Giữ liên hệ</td><td>Bài trắc nghiệm trên website</td><td class="n">2</td><td>Làm web</td><td><span class="tag">Làm sau</span></td><td>Làm khi biết bản PDF có người cần.</td></tr>
+<tr><td>Giữ liên hệ</td><td>Livestream hoặc webinar mỗi tháng</td><td class="n">4 đến 5</td><td>Vận hành</td><td><span class="tag">Làm sau</span></td><td>Tạo niềm tin nhanh, cần đủ người đăng ký.</td></tr>
+<tr data-s="now"><td>Chăm sóc</td><td>Zalo và một bảng tính theo dõi lead, nhắn tay theo mẫu</td><td class="n">2</td><td>Không</td><td><span class="tag now">Làm ngay</span></td><td>Đủ dùng khi lead còn ít.</td></tr>
+<tr><td>Chăm sóc</td><td>Chuỗi email hoặc Zalo OA tự động, nhóm cộng đồng riêng</td><td class="n">2</td><td>Phần mềm</td><td><span class="tag">Làm sau</span></td><td>Đáng làm khi lead đều và tin nhắn mẫu đã kiểm chứng.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="goi">
+<h2>Ba mức triển khai</h2>
+<div class="scroll"><table><thead><tr><th></th><th>A. Gọn</th><th>B. Chuẩn</th><th>C. Đẩy mạnh</th></tr></thead><tbody>
+<tr><td><b>Mục tiêu</b></td><td>Có danh sách liên hệ và biết nội dung nào kéo được người cần</td><td>Có lịch tư vấn đều hằng tuần</td><td>Mở rộng kênh và doanh thu</td></tr>
+<tr><td><b>Cách làm</b></td><td>8 bài/tháng, bản tự kiểm tra, ads thu liên hệ, nhắn Zalo</td><td>Gói A, thêm 12 bài/tháng, 1 webinar/tháng, tiếp thị lại</td><td>Gói B, thêm TikTok, Google Search, tự động hóa</td></tr>
+<tr><td><b>Giờ chị Hằng</b></td><td>Khoảng 6 giờ/tháng</td><td>Khoảng 12 giờ/tháng</td><td>Từ 20 giờ/tháng</td></tr>
+<tr><td><b>Ngân sách ads</b></td><td>Khoảng 1,8 triệu/tháng (60K/ngày)</td><td>3 đến 5 triệu/tháng</td><td>6 đến 10 triệu/tháng</td></tr>
+<tr><td><b>Người làm cùng</b></td><td>Chạy ads và một người viết, dựng</td><td>Thêm người vận hành webinar và tư vấn</td><td>Đội nội dung và tư vấn riêng</td></tr>
+<tr><td><b>Chỉ số chính</b></td><td>Số liên hệ, chi phí mỗi liên hệ, số cuộc trao đổi</td><td>Lịch đã diễn ra, khách trả phí</td><td>CAC, doanh thu thực thu</td></tr>
+<tr><td><b>Ưu điểm</b></td><td>Vừa sức, rủi ro tiền thấp</td><td>Tạo niềm tin nhanh hơn</td><td>Học nhanh, phủ rộng</td></tr>
+<tr><td><b>Nhược điểm</b></td><td>Chậm, dữ liệu ít</td><td>Dễ đuối nếu chị bận đột xuất</td><td>Chi cố định cao, chưa có nền để mở</td></tr>
+<tr><td><b>Áp dụng khi</b></td><td>Hiện tại</td><td>Qua được mốc đánh giá 18/01</td><td>CAC đã đo được và có lãi ở gói B</td></tr>
+</tbody></table></div>
+<div class="key"><p>Em khuyên làm gói A từ 07/12 đến 17/01. Lý do: đo lường chưa nối được với tiền thu, quỹ giờ của chị có hạn, và GCP chưa có danh sách người quan tâm để chăm.</p></div>
+</section>
+
+<section id="ads">
+<h2>Quảng cáo trong 6 tuần tới</h2>
+<div class="scroll"><table><thead><tr><th>Cách chạy 60K/ngày</th><th>Được</th><th>Mất</th></tr></thead><tbody>
+<tr><td>Giữ chiến dịch bán hàng, chỉ chỉnh vị trí</td><td>Ít thay đổi, tiếp tục xem ai bắt đầu thanh toán</td><td>Rất ít sự kiện để Meta học, không giữ được người chưa mua</td></tr>
+<tr class="hl"><td><b>Chuyển sang thu liên hệ bằng bản tự kiểm tra (đề xuất)</b></td><td>Nhiều tín hiệu hơn, có danh sách để chăm</td><td>Cần người nhắn lại trong 24 giờ, có lead chất lượng thấp</td></tr>
+<tr><td>Chia 40K thu liên hệ, 20K bán hàng</td><td>So được hai đường</td><td>Mỗi bên quá mỏng để đọc kết quả</td></tr>
+</tbody></table></div>
+<ol>
+<li><b>07/12 đến 13/12:</b> giữ chiến dịch hiện tại, tắt Audience Network, cột phải, Threads. Tạm tắt Reels cho đến khi có video dọc.</li>
+<li><b>Từ 14/12:</b> khi bản tự kiểm tra và sổ lead đã sẵn, tạm dừng chiến dịch bán hàng, dồn ngân sách vào một chiến dịch khách hàng tiềm năng, một nhóm quảng cáo, 3 mẫu.</li>
+<li><b>Mở lại bán hàng</b> khi có tệp đã tương tác đủ phân phối, dùng video và phản hồi khách.</li>
+</ol>
+</section>
+
+<section id="lam">
+<h2>Tài liệu và nội dung làm được ngay</h2>
+<h3>Bản nháp tự kiểm tra, chị Hằng sửa lại theo chuyên môn</h3>
+<p>Chấm mỗi câu từ 1 (không đúng) đến 5 (rất đúng).</p>
+<div class="two"><ol>
+<li>Sáu tháng qua tôi gần như không học được gì mới ở việc đang làm.</li>
+<li>Tôi biết người quản lý đang kỳ vọng gì để mình tiến lên.</li>
+<li>Tôi nói được ba việc mình làm tốt, kèm ví dụ.</li>
+<li>Điều tôi cần nhất ở công việc bây giờ đã khác ba năm trước.</li>
+<li>Tôi thấy một vai trò khác trong công ty mà mình muốn thử.</li>
+</ol><ol start="6">
+<li>Tôi đã tìm hiểu thật về ngành hoặc vai trò mình muốn chuyển sang.</li>
+<li>Tôi biết thu nhập tối thiểu mình cần giữ nếu thay đổi.</li>
+<li>Tôi có người đủ hiểu nghề để hỏi ý kiến.</li>
+<li>Tôi có một mốc thời gian phải quyết định.</li>
+<li>Tuần này tôi làm được một việc nhỏ để kiểm chứng lựa chọn.</li>
+</ol></div>
+<p class="small soft">Cuối tài liệu: ba nhóm gợi ý (ở lại và phát triển, chuyển vai, đổi nghề) và lời mời trao đổi 15 phút. Cách chấm cần chị Hằng định nghĩa, tài liệu không thay cho đánh giá chuyên môn.</p>
+<h3>Ba mẫu quảng cáo thu liên hệ</h3>
+<p class="small soft">Mốc tham chiếu khi viết: câu chính khoảng 125 ký tự trước nút "Xem thêm", tiêu đề khoảng 40 ký tự.</p>
+<div class="copyblock"><b>Góc tình huống</b><p class="line" data-max="125">Đi làm vài năm và thấy chững? Tự kiểm tra 10 câu để biết nên ở lại, chuyển vai hay đổi nghề.</p><p class="line" data-max="40">Nhận bản tự kiểm tra miễn phí</p></div>
+<div class="copyblock"><b>Góc chuyên gia</b><p class="line" data-max="125">Hơn 20 năm làm nhân sự, chị Hằng gợi ý 10 câu nên tự hỏi trước khi quyết định đổi việc.</p><p class="line" data-max="40">10 câu hỏi trước khi đổi việc</p></div>
+<div class="copyblock"><b>Góc thời điểm</b><p class="line" data-max="125">Định đổi việc sau Tết? Dành 5 phút xem mình đang cần rời đi hay cần một vai trò khác.</p><p class="line" data-max="40">Kiểm tra trước khi nộp đơn nghỉ</p></div>
+<p class="small soft">Biểu mẫu chỉ hỏi: họ tên, số Zalo, đang làm vai trò gì, khi nào cần quyết định. Có câu đồng ý được liên hệ.</p>
+<h3>Bốn tuần nội dung của gói A</h3>
+<div class="scroll"><table><thead><tr><th>Tuần</th><th>Video ngắn của chị</th><th>Bài hoặc carousel</th></tr></thead><tbody>
+<tr><td>14/12 đến 20/12</td><td>Ba dấu hiệu bạn đang chững lại</td><td>Giới thiệu chị Hằng bằng một câu chuyện nghề thật (ghim)</td></tr>
+<tr><td>21/12 đến 27/12</td><td>Chán việc hay chán môi trường?</td><td>Một trang Career Snapshot mẫu, đã che thông tin</td></tr>
+<tr><td>28/12 đến 03/01</td><td>Câu hỏi nên trả lời trước khi lên kế hoạch 2027</td><td>Carousel: ở lại, chuyển vai, đổi nghề khác nhau ra sao</td></tr>
+<tr><td>04/01 đến 10/01</td><td>Trả lời 3 câu người đọc đã hỏi</td><td>Một buổi tư vấn diễn ra thế nào, khách nhận được gì</td></tr>
+</tbody></table></div>
+<p>Nhịp cho chị: mỗi hai tuần một buổi quay khoảng 90 phút, người làm nội dung gửi sẵn câu hỏi trước hai ngày.</p>
+<h3>Tin nhắn Zalo đầu tiên</h3>
+<p id="zalo" style="background:var(--tint);padding:14px 16px;border-radius:6px">Chào anh/chị, em bên Global Career Path gửi bản tự kiểm tra mình vừa đăng ký. Làm xong, nếu có câu nào anh/chị thấy khó trả lời nhất thì cứ nhắn em. Hiện anh/chị đang cân nhắc chuyện gì trong công việc ạ?</p>
+<button class="copy" id="cp">Sao chép tin nhắn</button>
+<p class="small soft">Sau đó: ngày 3 gửi một video liên quan, ngày 7 mời trao đổi 15 phút, ngày 14 giới thiệu gói phù hợp. Người không muốn nhận thì dừng.</p>
+</section>
+
+<section id="lich">
+<h2>Lịch 90 ngày</h2>
+<p class="small soft">Dấu tích chỉ lưu trên trình duyệt đang dùng.</p>
+<div class="checks">
+<h3>07/12 đến 13/12: sửa và chuẩn bị</h3>
+<label><input type="checkbox" id="c1"><span>Tắt các vị trí đã nêu trong Ads Manager (người chạy ads)</span></label>
+<label><input type="checkbox" id="c2"><span>Thử đường đi trên iPhone và Android, đo tốc độ tải, kiểm tra sự kiện InitiateCheckout và Purchase (người chạy ads, người làm web)</span></label>
+<label><input type="checkbox" id="c3"><span>Lập sổ lead: nguồn, ngày, tình huống, trạng thái, số tiền thu (người chạy ads)</span></label>
+<label><input type="checkbox" id="c4"><span>Đối soát khách 1:1: ngày mua, số tiền, biết GCP từ đâu (GCP)</span></label>
+<label><input type="checkbox" id="c5"><span>Sửa và duyệt bản tự kiểm tra (chị Hằng)</span></label>
+<label><input type="checkbox" id="c6"><span>Chốt người viết, dựng video và người nhắn lead (chị Hằng)</span></label>
+<h3>14/12 đến 17/01: chạy gói A</h3>
+<label><input type="checkbox" id="c7"><span>Bật chiến dịch thu liên hệ với 3 mẫu</span></label>
+<label><input type="checkbox" id="c8"><span>Đăng 2 bài mỗi tuần, nhắn lead mới trong 24 giờ</span></label>
+<label><input type="checkbox" id="c9"><span>Mỗi thứ Hai xem 15 phút: chi, liên hệ, cuộc trao đổi, câu hỏi hay gặp</span></label>
+<label><input type="checkbox" id="c10"><span>Xin phản hồi từ khách đã hoàn thành dịch vụ</span></label>
+<h3>18/01 đến 07/03: quyết định bước tiếp</h3>
+<label><input type="checkbox" id="c11"><span>18/01 đánh giá theo mốc bên dưới, chọn giữ A, lên B hoặc sửa sản phẩm chào bán</span></label>
+<label><input type="checkbox" id="c12"><span>Giảm nhịp quanh Tết đầu tháng 2, chuẩn bị bài sẵn</span></label>
+<label><input type="checkbox" id="c13"><span>Sau Tết: thử một webinar "Đầu năm, ở lại hay đi?" nếu đã có danh sách để mời</span></label>
+</div>
+</section>
+
+<section id="kpi">
+<h2>Mốc đánh giá ngày 18/01</h2>
+<p class="soft">Đây là ngưỡng em đề xuất cho đợt thử, tính từ ngân sách 60K trong 35 ngày (2,1 triệu). Đây không phải số chuẩn ngành.</p>
+<div class="scroll"><table><thead><tr><th>Chỉ số</th><th>Đạt</th><th>Nếu không đạt, xem lại</th></tr></thead><tbody>
+<tr><td>Liên hệ từ quảng cáo</td><td>Từ 30, tức tối đa 70.000đ mỗi liên hệ</td><td>Mẫu quảng cáo và tài liệu</td></tr>
+<tr><td>Lead được nhắn trong 24 giờ</td><td>100%</td><td>Phân công người phụ trách</td></tr>
+<tr><td>Cuộc trao đổi 15 phút đã diễn ra</td><td>Từ 5</td><td>Chất lượng lead và tin nhắn</td></tr>
+<tr><td>Khách trả phí khớp được nguồn</td><td>Từ 1</td><td>Lời chào bán, giá, bằng chứng</td></tr>
+</tbody></table></div>
+<p>Mốc 30 liên hệ là mức tối thiểu để học được điều gì đó. Mức đó chưa chắc đã có lãi. Bảng tính dưới đây cho thấy mức cần đạt để có lãi theo giả định của GCP.</p>
+<h3>Mỗi liên hệ được phép tốn bao nhiêu</h3>
+<p class="small soft">Số điền sẵn là giả định để minh họa. GCP thay bằng số thật.</p>
+<div class="calc">
+<label for="cac">Chi phí tối đa để có một khách (đ)<input id="cac" type="number" min="0" step="10000" value="600000"></label>
+<label for="rate">Tỷ lệ liên hệ thành khách (%)<input id="rate" type="number" min="0" max="100" step="0.5" value="5"></label>
+<label for="bud">Ngân sách ads mỗi tháng (đ)<input id="bud" type="number" min="0" step="100000" value="1800000"></label>
+<p class="out" id="out" aria-live="polite"></p>
+</div>
+</section>
+
+<section id="chot">
+<h2>Năm việc cần chị Hằng chốt</h2>
+<ol>
+<li>Mỗi tháng chị dành được bao nhiêu giờ, và chị chọn lên hình hay ghi âm.</li>
+<li>Ai viết bài, dựng video, ai nhắn lead trong 24 giờ.</li>
+<li>Doanh thu hoặc số khách chị muốn có sau 90 ngày, và chi phí tối đa cho một khách.</li>
+<li>Đồng ý chuyển ads sang thu liên hệ từ 14/12 hay giữ bán trực tiếp.</li>
+<li>Ưu tiên người đi làm. HR Automation Lab, hướng nghiệp và du học tạm chưa làm trong đợt này.</li>
+</ol>
+</section>
+</div>
+</main>
+
+<footer class="w">Nguồn: Meta Ads Manager tài khoản GCP (truy xuất 05/12/2026); <a href="https://career.careerpathways.edu.vn/">landing page Career Pathways</a>; <a href="https://careerpathways.edu.vn/vi/chi-vu-thi-thu-hang">hồ sơ chị Vũ Thị Thu Hằng</a>; xác nhận của team về khách 1:1; khung brandformance tham khảo từ một video chia sẻ. Nội dung fanpage chưa được kiểm tra chi tiết trong báo cáo này.</footer>
+
+<script>
+const spend=[0,0,0,0,0,0,0,100,52854,31178,50276,79582,65434,76075,45994,70686,62064,51247,53117,43851,34916,65469,54462,62488,48741,72966,45107,14931,73682,64344,41929,22765,76432,57826,22791];
+const ic={24:1,27:1,31:2},f=new Intl.NumberFormat('vi-VN'),$=id=>document.getElementById(id);
+const max=Math.max(...spend);
+spend.forEach((v,i)=>{const b=document.createElement('button'),bar=document.createElement('i'),d=i<30?String(i+1).padStart(2,'0')+'/11':String(i-29).padStart(2,'0')+'/12',t=d+': '+f.format(v)+'đ, '+(ic[i]||0)+' lần bắt đầu thanh toán';b.type='button';b.title=t;b.setAttribute('aria-label',t);if(ic[i])b.className='ic';bar.style.height=(v/max*100)+'%';b.append(bar);b.onclick=()=>{$('chart').querySelector('[aria-current]')?.removeAttribute('aria-current');b.setAttribute('aria-current','true');$('pick').textContent=t};$('chart').append(b)});
+function show(v){['hieu-qua','chien-luoc'].forEach(k=>$('v-'+k).hidden=k!==v);document.querySelectorAll('[role=tab]').forEach(t=>t.setAttribute('aria-selected',String(t.dataset.v===v)))}
+document.querySelectorAll('[role=tab]').forEach(t=>t.onclick=()=>{show(t.dataset.v);try{history.replaceState(null,'','#'+t.dataset.v)}catch(e){}});
+function route(){show(location.hash==='#chien-luoc'?'chien-luoc':'hieu-qua')}addEventListener('hashchange',()=>{if(['#hieu-qua','#chien-luoc'].includes(location.hash))route()});route();
+document.querySelectorAll('[data-j]').forEach(a=>a.onclick=e=>{e.preventDefault();$(a.dataset.j).scrollIntoView()});
+document.querySelectorAll('#otable tbody tr').forEach(r=>{if(!r.dataset.s)r.dataset.s='later'});
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('#otable tbody tr').forEach(r=>r.hidden=b.dataset.f!=='all'&&r.dataset.s!==b.dataset.f)});
+document.querySelectorAll('.line').forEach(p=>{const n=[...p.textContent.normalize('NFC')].length,s=document.createElement('span');s.textContent=n+'/'+p.dataset.max+' ký tự';p.append(s)});
+document.querySelectorAll('.checks input').forEach(c=>{try{c.checked=localStorage.getItem('gcp-'+c.id)==='1'}catch(e){}c.onchange=()=>{try{localStorage.setItem('gcp-'+c.id,c.checked?'1':'0')}catch(e){}}});
+$('cp').onclick=()=>navigator.clipboard.writeText($('zalo').textContent).then(()=>$('cp').textContent='Đã sao chép').catch(()=>$('cp').textContent='Không sao chép được, hãy bôi đen đoạn trên');
+function calc(){const c=+$('cac').value,r=+$('rate').value/100,b=+$('bud').value,cpl=c*r;$('out').textContent=cpl>0?'Mỗi liên hệ tối đa '+f.format(Math.round(cpl))+'đ. Ở mức đó, ngân sách này cần mang về ít nhất '+Math.ceil(b/cpl)+' liên hệ, tương ứng khoảng '+(b/c).toLocaleString('vi-VN',{maximumFractionDigits:1})+' khách mỗi tháng.':'Nhập chi phí mỗi khách và tỷ lệ lớn hơn 0.'}
+['cac','rate','bud'].forEach(i=>$(i).oninput=calc);calc();
+</script>
+</body>
+</html>
